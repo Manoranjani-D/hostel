@@ -1,0 +1,146 @@
+
+
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('../images/bg 1.jpg'); /* relative path */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Header 1: Title */
+.top-header {
+  background-color: #d0f0c0;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+.top-header h1 {
+  color: #333;
+  font-size: 28px;
+}
+
+/* Header 2: User Info */
+.user-bar {
+  background-color: #e0f7fa;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.home-icon {
+  font-size: 24px;
+  color: #4CAF50;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.home-icon:hover {
+  color: #388e3c;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 2px solid #4CAF50;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.user-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #4CAF50;
+  object-fit: cover;
+}
+
+.username {
+  font-weight: bold;
+  color: #333;
+  font-size: 16px;
+}
+
+.logout-btn {
+  padding: 8px 12px;
+  background-color: #f44336;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Main Buttons */
+.main-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.main-buttons a {
+  text-decoration: none;
+}
+
+.main-buttons button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.main-buttons button:hover {
+  background-color: #45a049;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .user-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .main-buttons {
+    gap: 15px;
+    margin-top: 40px;
+  }
+
+  .main-buttons button {
+    width: 80%;
+  }
+
+  .right {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
